@@ -1,0 +1,15 @@
+/* Round Checkbox Styling */
+.ant-checkbox-inner {
+  border-radius: 50% !important;  /* makes it circular */
+  width: 18px;
+  height: 18px;
+}
+
+.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #1677ff !important; /* Ant Design primary blue */
+  border-color: #1677ff !important;
+}
+
+.ant-checkbox-inner::after {
+  border-radius: 50%;  /* makes the tick mark look smooth inside the circle */
+}
